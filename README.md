@@ -1,3 +1,5 @@
+# Image2CSS
+
 <p align="center">
   <img src="assets/logo.png" alt="Image2CSS" width="640">
 </p>
@@ -136,6 +138,21 @@ body { background-image: url("data:image/jpeg;base64,..."); }
 ```
 
 You can open it in any text editor and change a color by hand if you like.
+
+---
+
+## Disclaimer
+
+Image2CSS is a tool for creating custom themes from user-provided images. Users are responsible for ensuring they have the necessary rights, licenses, or permissions to use any images they import, embed, or distribute through generated CSS files.
+
+- **Copyright:** Only use images you own, have permission to use, or are otherwise legally permitted to use.
+- **Generated files:** Image2CSS does not verify image ownership, copyright status, or licensing. Generated CSS files may contain embedded copies of the images provided by users.
+- **Distribution:** Users are responsible for ensuring that sharing or distributing generated CSS files, including any embedded images, does not violate copyright laws or third-party rights.
+- **Relationship to mr man's downloader:** Image2CSS is designed specifically to work with mr man's downloader as a companion theming tool.
+
+Image2CSS is provided "as is", without warranties of any kind. The developer is not responsible for how users choose to use, modify, or distribute generated themes or their contents.
+
+By using Image2CSS, you acknowledge that you are responsible for the content you import and the files you create or distribute.
 
 ---
 
