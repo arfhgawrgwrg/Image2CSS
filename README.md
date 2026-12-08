@@ -9,6 +9,16 @@
   Pick a picture, tweak the look, save one <code>.css</code> file, import it. No install, no building, no code.
 </p>
 
+<p align="center">
+  <a href="#what-it-does">What it does</a> ·
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#how-to-use-it">How to use it</a> ·
+  <a href="#tips">Tips</a> ·
+  <a href="#troubleshooting">Troubleshooting</a> ·
+  <a href="#what-is-inside-the-css-file">CSS structure</a> ·
+  <a href="#disclaimer">Disclaimer</a>
+</p>
+
 ---
 
 ## What it does
